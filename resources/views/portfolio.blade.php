@@ -8,6 +8,10 @@
 
     <title>Aidil Chairi | Portfolio</title>
 
+    <link rel="icon"
+      type="image/svg+xml"
+      href="{{ asset('assets/favicon.svg') }}?v=2">
+
     <script src="https://cdn.tailwindcss.com"></script>
 
     <script>
